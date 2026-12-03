@@ -1,0 +1,39 @@
+{
+  "base": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "method": "rank-4 LoRA on four tied Qwen output-head rows; fixed GGUF decoder, unnormalized last hidden state",
+  "seed": 72,
+  "steps": 80,
+  "learning_rate": 0.001,
+  "train": 69,
+  "holdout": 23,
+  "classes": [
+    "rows",
+    "columns",
+    "focus",
+    "path"
+  ],
+  "class_counts": [
+    31,
+    16,
+    42,
+    3
+  ],
+  "before_train": {
+    "accuracy": 0.463768115942029,
+    "loss": 1.8902109861373901
+  },
+  "after_train": {
+    "accuracy": 0.6376811594202898,
+    "loss": 0.8022192120552063
+  },
+  "before_holdout": {
+    "accuracy": 0.391304347826087,
+    "loss": 2.1921262741088867
+  },
+  "after_holdout": {
+    "accuracy": 0.6086956521739131,
+    "loss": 1.0050207376480103
+  },
+  "holdout_split": "Supplementaries decks",
+  "license": "CC BY 4.0; Open Science Training Initiative; derived geometry and heuristic labels."
+}

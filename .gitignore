@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+build/
+dist/
+release/
+work/
+outputs/
+models/
+*.gguf
+*.safetensors
+office/
+HumanPPT_portable.zip

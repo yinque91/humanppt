@@ -1,0 +1,234 @@
+{
+  "topic": "以呆猫八条为元素的竞选班干部ppt，呆猫八条形象自己上网去搜",
+  "original_topic": "以呆毛八条为元素的竞选班干部ppt，呆毛八条形象自己上网去搜",
+  "intent": {
+    "goal": "竞选班干部演讲",
+    "audience": "班干部竞选听众",
+    "visual": "呆猫八条",
+    "role": "motif",
+    "mode": "original",
+    "style": "少女风"
+  },
+  "subject": "呆猫八条",
+  "count": 8,
+  "style": "少女风",
+  "sources": [],
+  "pages": [
+    {
+      "section": "开场",
+      "title": "开场：我是谁？为什么想当班干部？",
+      "lead": "我是呆猫八条，想用行动让班级更有趣。",
+      "layout": "cover",
+      "sections": [],
+      "notes": "本页为封面，无内容板块，仅用呆猫八条形象上网搜索的场景作为视觉焦点。",
+      "sources": [],
+      "image_prompt": "",
+      "image": "C:\\Users\\13394\\Documents\\Codex\\2026-12-02\\humanppt-v1-0-ppt-windows-ppt\\work\\test-home10\\projects\\20261203-110915-dc81fa\\media\\d9c221f5d81fadfe370dbda9.png",
+      "image_credit": {
+        "remote": "https://wx3.sinaimg.cn/middle/008G2uR4ly1i8l07byh9nj30m80m80wb.jpg",
+        "url": "https://www.sina.cn/news/detail/5247082525098717.html",
+        "title": "呆猫八条 · 是好吃的八条和淑熊！",
+        "credit": "呆猫八条",
+        "image": "C:\\Users\\13394\\Documents\\Codex\\2026-12-02\\humanppt-v1-0-ppt-windows-ppt\\work\\test-home10\\projects\\20261203-110915-dc81fa\\media\\d9c221f5d81fadfe370dbda9.png",
+        "license": "来源页面提供；正式发布前请确认授权"
+      }
+    },
+    {
+      "section": "个人优势",
+      "title": "我擅长组织活动，让班级更有趣",
+      "lead": "活动让班级充满笑声和回忆",
+      "layout": "focus",
+      "sections": [
+        [
+          "我的做法",
+          "活动策划能力"
+        ],
+        [
+          "可验证的证据",
+          "班级趣味提升"
+        ]
+      ],
+      "notes": "本页聚焦展示活动策划能力，用视觉化元素表现趣味性，避免文字堆砌。",
+      "sources": [],
+      "image_prompt": ""
+    },
+    {
+      "section": "行动方案",
+      "title": "我有耐心，能倾听大家的需求",
+      "lead": "我愿意蹲下来，听你说完每一句话。",
+      "layout": "focus",
+      "sections": [
+        [
+          "我的做法",
+          "呆猫八条蹲在课桌旁，耳朵微垂，尾巴轻轻摆动，正专注看着你"
+        ],
+        [
+          "可验证的证据",
+          "背景是教室一角，有同学举手、有笔记本、有小声讨论的氛围"
+        ]
+      ],
+      "notes": "此页强调倾听而非主导，用呆猫八条的静默姿态传递耐心与专注。",
+      "sources": [],
+      "image_prompt": "",
+      "image": "C:\\Users\\13394\\Documents\\Codex\\2026-12-02\\humanppt-v1-0-ppt-windows-ppt\\work\\test-home10\\projects\\20261203-110915-dc81fa\\media\\d9c221f5d81fadfe370dbda9.png",
+      "image_credit": {
+        "remote": "https://wx3.sinaimg.cn/middle/008G2uR4ly1i8l07byh9nj30m80m80wb.jpg",
+        "url": "https://www.sina.cn/news/detail/5247082525098717.html",
+        "title": "呆猫八条 · 是好吃的八条和淑熊！",
+        "credit": "呆猫八条",
+        "image": "C:\\Users\\13394\\Documents\\Codex\\2026-12-02\\humanppt-v1-0-ppt-windows-ppt\\work\\test-home10\\projects\\20261203-110915-dc81fa\\media\\d9c221f5d81fadfe370dbda9.png",
+        "license": "来源页面提供；正式发布前请确认授权"
+      }
+    },
+    {
+      "section": "班级愿景",
+      "title": "我爱学习，会带头完成任务",
+      "lead": "学习不是负担，是责任和榜样",
+      "layout": "focus",
+      "sections": [
+        [
+          "我的做法",
+          "学习任务完成率100%，从不拖拉"
+        ],
+        [
+          "可验证的证据",
+          "带头完成小组作业，主动查漏补缺"
+        ]
+      ],
+      "notes": "强调个人执行力与团队协作，不提口号",
+      "sources": [],
+      "image_prompt": ""
+    },
+    {
+      "section": "结尾",
+      "title": "我懂沟通，能协调同学关系",
+      "lead": "同学有意见我倾听，大家有矛盾我调解",
+      "layout": "rows",
+      "sections": [
+        [
+          "我的做法",
+          "用对话气泡展示沟通场景"
+        ],
+        [
+          "可验证的证据",
+          "用分叉箭头表示协调过程"
+        ]
+      ],
+      "notes": "此页强调沟通能力通过具体互动场景体现，避免抽象描述",
+      "sources": [],
+      "image_prompt": ""
+    },
+    {
+      "section": "开场",
+      "title": "我有创意，能策划新颖活动",
+      "lead": "我会用新奇想法让班级活动更有意思",
+      "layout": "columns",
+      "sections": [
+        [
+          "我的做法",
+          "策划‘猫爪寻宝’游戏，用班级物品藏谜题"
+        ],
+        [
+          "可验证的证据",
+          "设计‘八条主题日’，全员穿猫耳发箍拍照打卡"
+        ]
+      ],
+      "notes": "创意活动需结合班级实际，避免过度复杂",
+      "sources": [],
+      "image_prompt": "",
+      "image": "C:\\Users\\13394\\Documents\\Codex\\2026-12-02\\humanppt-v1-0-ppt-windows-ppt\\work\\test-home10\\projects\\20261203-110915-dc81fa\\media\\d9c221f5d81fadfe370dbda9.png",
+      "image_credit": {
+        "remote": "https://wx3.sinaimg.cn/middle/008G2uR4ly1i8l07byh9nj30m80m80wb.jpg",
+        "url": "https://www.sina.cn/news/detail/5247082525098717.html",
+        "title": "呆猫八条 · 是好吃的八条和淑熊！",
+        "credit": "呆猫八条",
+        "image": "C:\\Users\\13394\\Documents\\Codex\\2026-12-02\\humanppt-v1-0-ppt-windows-ppt\\work\\test-home10\\projects\\20261203-110915-dc81fa\\media\\d9c221f5d81fadfe370dbda9.png",
+        "license": "来源页面提供；正式发布前请确认授权"
+      }
+    },
+    {
+      "section": "个人优势",
+      "title": "我有责任心，会主动承担责任",
+      "lead": "责任不是别人给的，是我自己扛起来的。",
+      "layout": "focus",
+      "sections": [
+        [
+          "我的做法",
+          "责任从不等别人喊，我主动揽下来"
+        ],
+        [
+          "可验证的证据",
+          "任务没完成？我先补上，再问大家"
+        ]
+      ],
+      "notes": "用‘主动’替代‘被动’，强调行动力而非等待指令。",
+      "sources": [],
+      "image_prompt": ""
+    },
+    {
+      "section": "行动方案",
+      "title": "请投我一票，让班级更棒！",
+      "lead": "我用行动证明，能为班级带来改变",
+      "layout": "focus",
+      "sections": [
+        [
+          "我的做法",
+          "投票按钮设计：萌系猫爪形状，配“投我一票”字样"
+        ],
+        [
+          "可验证的证据",
+          "背景为浅粉渐变，点缀小星星与猫爪脚印，呼应呆猫八条形象"
+        ]
+      ],
+      "notes": "本页聚焦呼吁投票，视觉元素强化可爱与亲和力，避免复杂排版",
+      "sources": [],
+      "image_prompt": ""
+    }
+  ],
+  "media": [
+    {
+      "remote": "https://wx3.sinaimg.cn/middle/008G2uR4ly1i8l07byh9nj30m80m80wb.jpg",
+      "url": "https://www.sina.cn/news/detail/5247082525098717.html",
+      "title": "呆猫八条 · 是好吃的八条和淑熊！",
+      "credit": "呆猫八条",
+      "image": "C:\\Users\\13394\\Documents\\Codex\\2026-12-02\\humanppt-v1-0-ppt-windows-ppt\\work\\test-home10\\projects\\20261203-110915-dc81fa\\media\\d9c221f5d81fadfe370dbda9.png",
+      "license": "来源页面提供；正式发布前请确认授权"
+    }
+  ],
+  "theme": {
+    "background": "FBF4E5",
+    "ink": "1C3281",
+    "accent": "AE372C",
+    "font": "黑体"
+  },
+  "art_direction": {
+    "kind": "print",
+    "theme": {
+      "background": "FBF4E5",
+      "ink": "1C3281",
+      "accent": "AE372C",
+      "font": "黑体"
+    },
+    "medium": "hand-pulled editorial monotype, saturated ultramarine and vermilion ink, warm uncoated paper, imperfect print edges"
+  },
+  "outline": [
+    "开场：我是谁？为什么想当班干部？",
+    "第一项：我擅长组织活动，让班级更有趣",
+    "第二项：我有耐心，能倾听大家的需求",
+    "第三项：我爱学习，会带头完成任务",
+    "第四项：我懂沟通，能协调同学关系",
+    "第五项：我有创意，能策划新颖活动",
+    "第六项：我有责任心，会主动承担责任",
+    "结尾：请投我一票，让班级更棒！"
+  ],
+  "suggestions": [
+    "rows",
+    "focus",
+    "focus",
+    "focus",
+    "focus",
+    "focus",
+    "focus",
+    "focus"
+  ]
+}

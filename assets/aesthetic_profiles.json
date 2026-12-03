@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "method": "colour/contrast/tonal k-means profile bank; no neural fine-tune",
+  "records": 102,
+  "art": 96,
+  "families": [
+    {
+      "family": "visual-1",
+      "count": 20,
+      "palette": [
+        "E5DBCF",
+        "D5CBBF",
+        "BFB5A9",
+        "A1998E",
+        "766F67"
+      ],
+      "brightness": 0.6084,
+      "contrast": 0.1926,
+      "saturation": 0.074,
+      "warmth": 0.0633,
+      "examples": [
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection"
+      ]
+    },
+    {
+      "family": "visual-2",
+      "count": 16,
+      "palette": [
+        "E4D9BE",
+        "DBCEB5",
+        "D7C9AE",
+        "CFC0A3",
+        "BAA98C"
+      ],
+      "brightness": 0.7331,
+      "contrast": 0.1081,
+      "saturation": 0.1624,
+      "warmth": 0.1592,
+      "examples": [
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection"
+      ]
+    },
+    {
+      "family": "visual-3",
+      "count": 11,
+      "palette": [
+        "ECE2D6",
+        "E8DED2",
+        "E2D9CE",
+        "CBC4B9",
+        "89837B"
+      ],
+      "brightness": 0.756,
+      "contrast": 0.1379,
+      "saturation": 0.0484,
+      "warmth": 0.0424,
+      "examples": [
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection"
+      ]
+    },
+    {
+      "family": "visual-4",
+      "count": 21,
+      "palette": [
+        "BFBBB1",
+        "B0A897",
+        "76746A",
+        "36332D",
+        "1E1A18"
+      ],
+      "brightness": 0.4433,
+      "contrast": 0.2168,
+      "saturation": 0.0312,
+      "warmth": 0.004,
+      "examples": [
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection"
+      ]
+    },
+    {
+      "family": "visual-5",
+      "count": 28,
+      "palette": [
+        "CDBEA7",
+        "BAAA94",
+        "A49582",
+        "877B6C",
+        "585046"
+      ],
+      "brightness": 0.5113,
+      "contrast": 0.1715,
+      "saturation": 0.1229,
+      "warmth": 0.1123,
+      "examples": [
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection",
+        "https://www.metmuseum.org/art/collection"
+      ]
+    }
+  ],
+  "source": "Met Open Access public-domain art; character references are separate"
+}
